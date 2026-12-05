@@ -1,8 +1,6 @@
 <img src="assets/banner.png" alt="Christian. A: I build the tools I wish existed." width="100%">
 
-### I build the tools I wish existed.
-
-I design systems of AI agents, direct them, and ship. Claude Code writes the code; I own the architecture, the product and the call on what ships. Self-taught, from internet-cafe gamer to a full editor of my own.
+I design systems of AI agents, direct them, and ship. Claude Code writes the code; I own the architecture, the product and the call on what ships. Self-taught.
 
 ---
 
