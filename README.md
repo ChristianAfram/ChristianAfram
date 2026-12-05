@@ -4,7 +4,7 @@ I design systems of AI agents, direct them, and ship. Claude Code writes the cod
 
 ---
 
-### ✳️ VS Claude: the flagship
+### VS Claude: the flagship
 
 **[VS Claude](https://github.com/ChristianAfram/vs-claude-ide)** is a Code-OSS fork built around Claude Code.
 
@@ -26,7 +26,7 @@ My web design company in the Netherlands. Sites are designed in Framer, then reb
 
 ### Stack
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-141413?style=flat-square)
 ![Multi-agent systems](https://img.shields.io/badge/Multi--agent_systems-141413?style=flat-square)
 ![Rust](https://img.shields.io/badge/Rust_(learning)-141413?style=flat-square&logo=rust&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Linux_/_Fedora-141413?style=flat-square&logo=fedora&logoColor=white)
